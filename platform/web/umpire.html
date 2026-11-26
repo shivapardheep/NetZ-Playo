@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Net Z · Umpire</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="/competition.css" />
+    <script type="module" src="/umpire.js"></script>
+  </head>
+  <body class="umpire-body">
+    <main class="umpire-shell">
+      <a class="brand" href="/" aria-label="Net Z home"
+        ><span>Net</span><img src="/assets/logo.png" alt="Z"
+      /></a>
+      <div class="competition-hero">
+        <div>
+          <div class="section-tag">Match umpire link</div>
+          <h1>Match scoring</h1>
+          <p>Score points in your browser without an account or app install.</p>
+        </div>
+        <img
+          src="/assets/academy-coach-3d.png"
+          alt="Badminton coach illustration"
+        />
+      </div>
+      <p id="message" role="status" aria-live="polite">Opening your match…</p>
+      <section id="score"></section>
+      <div class="umpire-tools">
+        <button id="refresh" class="button secondary">Refresh score</button>
+        <button id="retry" class="button" hidden>Retry pending point</button>
+        <a id="open-app" class="text-link" hidden>Open in Flutter app</a>
+      </div>
+      <p class="caption">
+        Keep this link with your chosen umpire. The organiser can replace or
+        revoke it. Online scoring only; wait for each point to be saved. Local
+        demo rules, not an official federation scoring service.
+      </p>
+    </main>
+  </body>
+</html>

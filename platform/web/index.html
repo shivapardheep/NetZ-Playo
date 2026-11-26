@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#1456d8" />
+    <meta
+      name="description"
+      content="Net Z brings badminton courts, coaching, community games and gear together."
+    />
+    <title>Net Z · Courts, games, and coaching</title>
+    <link rel="icon" href="/assets/logo.png" />
+    <link rel="stylesheet" href="/style.css" />
+    <script type="module" src="/site.js"></script>
+  </head>
+  <body>
+    <div class="preview-strip">
+      Local development preview
+      <span>Synthetic venues and prices · no payments collected</span>
+    </div>
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Net Z home"
+        ><span>Net</span><img src="/assets/logo.png" alt="Z"
+      /></a>
+      <nav aria-label="Main navigation">
+        <a href="#venues">Courts</a>
+        <a href="#community">Games</a>
+        <a href="#academy">Academy</a>
+        <a href="#store">Pro shop</a>
+      </nav>
+      <div class="header-actions">
+        <button class="text-button" id="account-button">Sign in</button>
+        <a class="button small" href="/app/">Open app</a>
+      </div>
+    </header>
+    <main>
+      <section class="hero site-width">
+        <div class="hero-copy">
+          <div class="section-tag">Bengaluru badminton</div>
+          <h1>Courts, games, and coaching in one place</h1>
+          <p>
+            Book indoor badminton courts, join local doubles sessions, follow
+            academy training, and pick up match gear from one Net Z account.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#venues">Find a court</a>
+            <a class="button outline" href="#academy">Explore academy</a>
+          </div>
+          <div class="hero-note">
+            <span class="mini-court" aria-hidden="true"></span>
+            <span>Courts, community games, and coaching on shared inventory</span>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img
+            src="/assets/hero.png"
+            alt="Illustrated badminton athlete preparing for a rally"
+          />
+        </div>
+      </section>
+      <section class="finder site-width" aria-label="Find a venue">
+        <div class="finder-city">
+          <span class="field-label">City</span>
+          <b>Bengaluru</b>
+        </div>
+        <label>
+          <span class="field-label">Search area or club</span>
+          <input
+            id="venue-search"
+            type="search"
+            placeholder="Rajajinagar, Whitefield, JP Nagar"
+            aria-label="Search venues"
+          />
+        </label>
+        <a class="button" href="#venues">Show courts</a>
+      </section>
+      <section class="site-width section" id="venues">
+        <div class="section-head">
+          <div>
+            <div class="section-tag">Courts</div>
+            <h2>Indoor badminton venues</h2>
+          </div>
+          <a class="text-link" href="/app/#venues">All venues</a>
+        </div>
+        <div class="venue-grid" id="venue-list"><p>Loading courts…</p></div>
+      </section>
+      <section class="site-width community-block section" id="community">
+        <div class="community-copy">
+          <div class="section-tag">Community games</div>
+          <h2>Shared doubles and open play</h2>
+          <p>
+            Host a friendly doubles session or request a spot in an open game.
+            Hosts approve players before opening the group chat.
+          </p>
+          <a class="button" href="/app/#games">Browse games</a>
+          <p class="caption">
+            Hosting creates a game; reserve the court separately
+          </p>
+        </div>
+        <div class="game-stack" id="game-list"></div>
+      </section>
+      <section class="site-width section" id="academy">
+        <div class="academy-banner">
+          <div>
+            <div class="section-tag">Academy</div>
+            <h2>Coaching and training batches</h2>
+            <p>
+              Find an academy branch, meet your coach, and keep class
+              schedules, attendance, and assessments in one place.
+            </p>
+            <a class="button" href="/app/#academy">Explore academies</a>
+          </div>
+          <img
+            src="/assets/coach-tile-v2.png"
+            alt="Illustrative badminton coach"
+          />
+        </div>
+      </section>
+      <section class="site-width section" id="live">
+        <div class="section-head">
+          <div>
+            <div class="section-tag">Live scores</div>
+            <h2>Courtside match feed</h2>
+          </div>
+          <span class="live-badge"><span class="live-dot" aria-hidden="true"></span>Live demo</span>
+        </div>
+        <div id="live-list" class="live-grid"></div>
+        <p class="caption">
+          Scores refresh every five seconds from the shared server · Synthetic
+          single-game scoring, no official results
+        </p>
+      </section>
+      <section class="site-width section" id="store">
+        <div class="section-head">
+          <div>
+            <div class="section-tag">Pro shop</div>
+            <h2>Rackets, shuttles, and court shoes</h2>
+          </div>
+          <button class="text-link" id="bag-button">
+            Bag <span class="count-pill" id="bag-count">0</span>
+          </button>
+        </div>
+        <div class="product-grid" id="product-list"></div>
+      </section>
+      <section class="join-banner site-width">
+        <div>
+          <div class="section-tag">One account</div>
+          <h2>Courts, games, and academy in one Net Z profile</h2>
+        </div>
+        <a class="button white" href="/app/">Open Net Z</a>
+      </section>
+    </main>
+    <footer class="site-width">
+      <a class="brand" href="/"
+        ><span>Net</span><img src="/assets/logo.png" alt="Z"
+      /></a>
+      <p>Play. Connect. Grow.</p>
+      <div>
+        <a href="/app/#profile">Your account</a>
+        <a href="/admin">Administration</a>
+        <button class="text-button" id="terms-button">Preview terms</button>
+      </div>
+      <small
+        >Local development edition · Illustrative artwork and synthetic
+        inventory</small
+      >
+    </footer>
+    <dialog id="account-dialog">
+      <form id="login-form">
+        <button
+          type="button"
+          class="dialog-close"
+          data-close
+          aria-label="Close"
+        >
+          ×
+        </button>
+        <div class="section-tag">Account</div>
+        <h2>Sign in to Net Z</h2>
+        <p>Use the same account on the website and Flutter app.</p>
+        <label
+          >Email<input
+            name="email"
+            type="email"
+            required
+            autocomplete="username"
+        /></label>
+        <label
+          >Password<input
+            name="password"
+            type="password"
+            minlength="10"
+            required
+            autocomplete="current-password"
+        /></label>
+        <p class="form-error" role="alert"></p>
+        <button class="button">Sign in</button>
+        <a class="text-link" href="/app/#register"
+          >New here? Create an account in the app</a
+        >
+      </form>
+    </dialog>
+    <dialog id="bag-dialog">
+      <button class="dialog-close" data-close aria-label="Close">×</button>
+      <h2>Your bag</h2>
+      <div id="bag-lines"></div>
+      <form id="order-form">
+        <label
+          >Fulfilment<select name="fulfilment">
+            <option value="collection">Branch collection</option>
+            <option value="delivery">Home delivery</option>
+          </select></label
+        >
+        <label
+          >Collection or fulfilment branch<select
+            name="venue_id"
+            id="order-venue"
+          ></select
+        ></label>
+        <label
+          >Delivery address (required for delivery)<textarea
+            name="address"
+            maxlength="500"
+          ></textarea>
+        </label>
+        <p class="caption">
+          Local order simulation · No payment, shipment or collection commitment
+        </p>
+        <p class="form-error" role="alert"></p>
+        <button class="button">Place demo order</button>
+      </form>
+    </dialog>
+    <dialog id="terms-dialog">
+      <button class="dialog-close" data-close aria-label="Close">×</button>
+      <h2>Local preview terms</h2>
+      <p>
+        This workspace demonstrates Net Z with synthetic venues, prices,
+        inventory and events. Do not use it for actual court access, purchases
+        or official competition.
+      </p>
+      <p>
+        No payments are collected. Accounts and activity are stored on this
+        computer. Use test information only. Adult accounts only; guardian
+        onboarding is pending. These are demonstration terms, not customer legal
+        terms.
+      </p>
+    </dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>

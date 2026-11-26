@@ -1,0 +1,51 @@
+name: netz_mobile_prototype
+description: Net Z connected local development app and preserved visual prototype.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ^3.13.0
+dependencies:
+  cupertino_icons: ^1.0.8
+  file_picker: 10.3.10
+  flutter:
+    sdk: flutter
+  http: ^1.6.0
+  image_picker: ^1.2.3
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png
+    - assets/net-z-original-wordmark.png
+    - assets/home-play-3d.png
+    - assets/home-court-3d.png
+    - assets/home-coaching-3d.png
+    - assets/home-member-3d.png
+    - assets/home-planner-3d.png
+    - assets/venue-indoor-3d.png
+    - assets/games-community-3d.png
+    - assets/games-host-3d.png
+    - assets/games-discover-3d.png
+    - assets/match-live-3d.png
+    - assets/match-trophy-3d.png
+    - assets/match-umpire-3d.png
+    - assets/hero.png
+    - assets/shop.png
+    - assets/product-racket.png
+    - assets/product-shuttles.png
+    - assets/product-shoes.png
+    - assets/academy-coach-3d.png
+    - assets/academy-batches-3d.png
+    - assets/academy-progress-3d.png
+    - assets/academy.png
+    - assets/court.png
+    - assets/court-tile-v2.png
+    - assets/coach-tile-v2.png
+    - assets/coach.png
+  fonts:
+    - family: Manrope
+      fonts:
+        - asset: assets/fonts/Manrope.ttf
